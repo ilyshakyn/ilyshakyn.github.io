@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-title-ru="Политика конфиденциальности — Amatoria" data-title-en="Privacy Policy — Amatoria">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,20 +7,21 @@
   <meta name="theme-color" content="#0d0d11">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
     <a class="logo" href="./"><img class="logo-mark" src="img/logo.png" alt="">AMATORIA</a>
+    <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-set-lang="ru">RU</button><button type="button" data-set-lang="en">EN</button></div>
   </div>
 </header>
 
 <main class="legal">
   <div class="wrap">
-    <div class="lang-switch"><a href="#ru">Русский</a><a href="#en">English</a></div>
 
-    <article id="ru" lang="ru">
+    <article id="ru" lang="ru" data-l="ru">
       <h1>Политика конфиденциальности Amatoria</h1>
       <p class="date">Последнее обновление: 13 ноября 2026 г.</p>
 
@@ -85,9 +86,7 @@
       <p>Email: <a href="mailto:ilyshakyn@bk.ru">ilyshakyn@bk.ru</a></p>
     </article>
 
-    <hr class="sep">
-
-    <article id="en" lang="en">
+    <article id="en" lang="en" data-l="en">
       <h1>Amatoria Privacy Policy</h1>
       <p class="date">Last updated: November 13, 2026</p>
 
@@ -157,7 +156,7 @@
 <footer>
   <div class="wrap">
     <div>© 2026 Amatoria</div>
-    <div><a href="./">Главная</a><a href="delete-account.html">Удаление аккаунта</a><a href="terms.html">Соглашение</a></div>
+    <div><a href="./"><span data-l="ru">Главная</span><span data-l="en">Home</span></a><a href="delete-account.html"><span data-l="ru">Удаление аккаунта</span><span data-l="en">Delete account</span></a><a href="terms.html"><span data-l="ru">Соглашение</span><span data-l="en">Terms of Use</span></a></div>
   </div>
 </footer>
 

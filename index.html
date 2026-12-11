@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru"
+  data-title-ru="Amatoria — уверенность и общение за 21 день"
+  data-title-en="Amatoria — confidence and communication in 21 days"
+  data-desc-ru="Amatoria — приложение-коуч для уверенности и общения. Диагностика, курс из 21 дня с ежедневными заданиями и библиотека статей."
+  data-desc-en="Amatoria is a pocket coach for confidence and communication. An assessment, a 21-day course with daily tasks and a library of articles.">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,17 +16,21 @@
   <meta name="theme-color" content="#0d0d11">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
     <a class="logo" href="./"><img class="logo-mark" src="img/logo.png" alt="">AMATORIA</a>
-    <nav class="links">
-      <a href="#features">Возможности</a>
-      <a href="#how">Как это работает</a>
-      <a href="#download">Скачать</a>
-    </nav>
+    <div class="top-right">
+      <nav class="links">
+        <a href="#features"><span data-l="ru">Возможности</span><span data-l="en">Features</span></a>
+        <a href="#how"><span data-l="ru">Как это работает</span><span data-l="en">How it works</span></a>
+        <a href="#download"><span data-l="ru">Скачать</span><span data-l="en">Download</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-set-lang="ru">RU</button><button type="button" data-set-lang="en">EN</button></div>
+    </div>
   </div>
 </header>
 
@@ -30,14 +38,16 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <span class="badge">Доступно в Google Play</span>
-        <h1>Стань <span class="grad-text">увереннее</span> за&nbsp;21&nbsp;день</h1>
-        <p class="lead">Amatoria — карманный коуч по уверенности и общению. Пройди диагностику, получай задание на каждый день и смотри, как растёт твой прогресс.</p>
+        <span class="badge"><span data-l="ru">Доступно в Google Play</span><span data-l="en">Available on Google Play</span></span>
+        <h1 data-l="ru">Стань <span class="grad-text">увереннее</span> за&nbsp;21&nbsp;день</h1>
+        <h1 data-l="en">Become <span class="grad-text">more confident</span> in&nbsp;21&nbsp;days</h1>
+        <p class="lead" data-l="ru">Amatoria — карманный коуч по уверенности и общению. Пройди диагностику, получай задание на каждый день и смотри, как растёт твой прогресс.</p>
+        <p class="lead" data-l="en">Amatoria is a pocket coach for confidence and communication. Take the assessment, get a task for every day and watch your progress grow.</p>
         <a class="gp-btn" href="https://play.google.com/store/apps/details?id=app.amatoria" target="_blank" rel="noopener">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#00d7fe" d="M7 4.5 26.6 24 7 43.5c-.6-.4-1-1.1-1-2V6.5c0-.9.4-1.6 1-2z"/><path fill="#00f076" d="M33.2 17.4 26.6 24 7 4.5c.3-.2.7-.3 1.1-.3.4 0 .8.1 1.2.3z"/><path fill="#ff3a44" d="M33.2 30.6 9.3 43.7c-.4.2-.8.3-1.2.3-.4 0-.8-.1-1.1-.3L26.6 24z"/><path fill="#ffd400" d="m41 24.4-7.8 6.2-6.6-6.6 6.6-6.6 7.6 5.6c.6.4.6 1.1.2 1.4z"/></svg>
-          <span class="gp-text"><span class="gp-small">Скачать в</span><span class="gp-big">Google Play</span></span>
+          <span class="gp-text"><span class="gp-small"><span data-l="ru">Скачать в</span><span data-l="en">Get it on</span></span><span class="gp-big">Google Play</span></span>
         </a>
-        <p class="hero-note">Бесплатно · 18+</p>
+        <p class="hero-note"><span data-l="ru">Бесплатно · 18+</span><span data-l="en">Free · 18+</span></p>
       </div>
 
       <div class="phones">
@@ -47,11 +57,11 @@
             <div class="mock">
               <div class="pic" style="background-image:url(img/onb_communication.jpg)"></div>
               <div class="body">
-                <div class="day">День 4 из 21</div>
-                <div class="ttl">Заговори первым</div>
-                <div class="txt">Начни короткий разговор с незнакомым человеком: спроси совет или сделай комплимент.</div>
+                <div class="day"><span data-l="ru">День 4 из 21</span><span data-l="en">Day 4 of 21</span></div>
+                <div class="ttl"><span data-l="ru">Заговори первым</span><span data-l="en">Speak first</span></div>
+                <div class="txt"><span data-l="ru">Начни короткий разговор с незнакомым человеком: спроси совет или сделай комплимент.</span><span data-l="en">Start a short chat with a stranger: ask for advice or give a compliment.</span></div>
                 <div class="bar"><span style="width:19%"></span></div>
-                <div class="btn">Задание выполнено</div>
+                <div class="btn"><span data-l="ru">Задание выполнено</span><span data-l="en">Task done</span></div>
               </div>
             </div>
           </div>
@@ -61,11 +71,11 @@
             <div class="mock">
               <div class="pic" style="background-image:url(img/onb_confidence.jpg)"></div>
               <div class="body">
-                <div class="day">Твой архетип</div>
-                <div class="ttl">Развивай уверенность</div>
-                <div class="txt">Диагностика покажет твои сильные стороны и подберёт задания под тебя.</div>
+                <div class="day"><span data-l="ru">Твой архетип</span><span data-l="en">Your archetype</span></div>
+                <div class="ttl"><span data-l="ru">Развивай уверенность</span><span data-l="en">Build confidence</span></div>
+                <div class="txt"><span data-l="ru">Диагностика покажет твои сильные стороны и подберёт задания под тебя.</span><span data-l="en">The assessment shows your strengths and picks tasks that fit you.</span></div>
                 <div class="bar"><span style="width:62%"></span></div>
-                <div class="btn">Начать курс</div>
+                <div class="btn"><span data-l="ru">Начать курс</span><span data-l="en">Start the course</span></div>
               </div>
             </div>
           </div>
@@ -76,28 +86,28 @@
 
   <section id="features" class="alt">
     <div class="wrap">
-      <h2>Что внутри</h2>
-      <p class="sub">Не мотивационные цитаты, а конкретные шаги: что сделать сегодня, чтобы завтра чувствовать себя увереннее.</p>
+      <h2><span data-l="ru">Что внутри</span><span data-l="en">What's inside</span></h2>
+      <p class="sub"><span data-l="ru">Не мотивационные цитаты, а конкретные шаги: что сделать сегодня, чтобы завтра чувствовать себя увереннее.</span><span data-l="en">Not motivational quotes, but concrete steps: what to do today to feel more confident tomorrow.</span></p>
       <div class="features">
         <div class="card">
           <img src="img/onb_confidence.jpg" alt="" loading="lazy">
           <div class="in">
-            <h3>Курс «21 день»</h3>
-            <p>Каждый день — новое задание. Перед ним — прогноз, после — короткая рефлексия. Уровень и серия дней растут вместе с тобой.</p>
+            <h3><span data-l="ru">Курс «21 день»</span><span data-l="en">The 21-day course</span></h3>
+            <p><span data-l="ru">Каждый день — новое задание. Перед ним — прогноз, после — короткая рефлексия. Уровень и серия дней растут вместе с тобой.</span><span data-l="en">A new task every day. A prediction before it, a short reflection after. Your level and streak grow with you.</span></p>
           </div>
         </div>
         <div class="card">
           <img src="img/section_psychology.jpg" alt="" loading="lazy">
           <div class="in">
-            <h3>Диагностика</h3>
-            <p>Ответь на вопросы — и узнай свой архетип и сильные стороны. Курс подстроится под твой результат.</p>
+            <h3><span data-l="ru">Диагностика</span><span data-l="en">Assessment</span></h3>
+            <p><span data-l="ru">Ответь на вопросы — и узнай свой архетип и сильные стороны. Курс подстроится под твой результат.</span><span data-l="en">Answer a few questions to find your archetype and strengths. The course adapts to your result.</span></p>
           </div>
         </div>
         <div class="card">
           <img src="img/section_dates.jpg" alt="" loading="lazy">
           <div class="in">
-            <h3>Библиотека статей</h3>
-            <p>Психология, речь, стиль, знакомства офлайн и онлайн, свидания и отношения. После статьи — короткий тест.</p>
+            <h3><span data-l="ru">Библиотека статей</span><span data-l="en">Article library</span></h3>
+            <p><span data-l="ru">Психология, речь, стиль, знакомства офлайн и онлайн, свидания и отношения. После статьи — короткий тест.</span><span data-l="en">Psychology, speech, style, meeting people offline and online, dates and relationships. A short quiz after each article.</span></p>
           </div>
         </div>
       </div>
@@ -106,13 +116,13 @@
 
   <section id="how">
     <div class="wrap">
-      <h2>Как это работает</h2>
-      <p class="sub">Пять минут в день. Малые шаги — большой прогресс.</p>
+      <h2><span data-l="ru">Как это работает</span><span data-l="en">How it works</span></h2>
+      <p class="sub"><span data-l="ru">Пять минут в день. Малые шаги — большой прогресс.</span><span data-l="en">Five minutes a day. Small steps, big progress.</span></p>
       <div class="steps">
-        <div class="step"><h3>Пройди диагностику</h3><p>Несколько минут, чтобы понять, с чего начать именно тебе.</p></div>
-        <div class="step"><h3>Получи задание дня</h3><p>Одно понятное действие в реальной жизни — без лишней теории.</p></div>
-        <div class="step"><h3>Выполни и отметь</h3><p>Запиши, как всё прошло, и сравни с тем, что ожидал.</p></div>
-        <div class="step"><h3>Смотри на прогресс</h3><p>Уровень, серия дней и результаты «до» и «после».</p></div>
+        <div class="step"><h3><span data-l="ru">Пройди диагностику</span><span data-l="en">Take the assessment</span></h3><p><span data-l="ru">Несколько минут, чтобы понять, с чего начать именно тебе.</span><span data-l="en">A few minutes to see where you should start.</span></p></div>
+        <div class="step"><h3><span data-l="ru">Получи задание дня</span><span data-l="en">Get today's task</span></h3><p><span data-l="ru">Одно понятное действие в реальной жизни — без лишней теории.</span><span data-l="en">One clear action in real life, without extra theory.</span></p></div>
+        <div class="step"><h3><span data-l="ru">Выполни и отметь</span><span data-l="en">Do it and check it off</span></h3><p><span data-l="ru">Запиши, как всё прошло, и сравни с тем, что ожидал.</span><span data-l="en">Note how it went and compare it with what you expected.</span></p></div>
+        <div class="step"><h3><span data-l="ru">Смотри на прогресс</span><span data-l="en">Track your progress</span></h3><p><span data-l="ru">Уровень, серия дней и результаты «до» и «после».</span><span data-l="en">Your level, streak and before-and-after results.</span></p></div>
       </div>
     </div>
   </section>
@@ -120,20 +130,21 @@
   <section class="alt">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b class="grad-text">21</b><span>день курса с заданиями</span></div>
-        <div class="stat"><b class="grad-text">80+</b><span>статей с тестами</span></div>
-        <div class="stat"><b class="grad-text">10</b><span>тем: от психологии до свиданий</span></div>
+        <div class="stat"><b class="grad-text">21</b><span><span data-l="ru">день курса с заданиями</span><span data-l="en">days of tasks in the course</span></span></div>
+        <div class="stat"><b class="grad-text">80+</b><span><span data-l="ru">статей с тестами</span><span data-l="en">articles with quizzes</span></span></div>
+        <div class="stat"><b class="grad-text">10</b><span><span data-l="ru">тем: от психологии до свиданий</span><span data-l="en">topics, from psychology to dates</span></span></div>
       </div>
     </div>
   </section>
 
   <section id="download" class="cta">
     <div class="wrap">
-      <h2>Начни <span class="grad-text">сегодня</span></h2>
-      <p class="sub">Скачай Amatoria бесплатно и выполни первое задание уже сегодня.</p>
+      <h2 data-l="ru">Начни <span class="grad-text">сегодня</span></h2>
+      <h2 data-l="en">Start <span class="grad-text">today</span></h2>
+      <p class="sub"><span data-l="ru">Скачай Amatoria бесплатно и выполни первое задание уже сегодня.</span><span data-l="en">Download Amatoria for free and complete your first task today.</span></p>
       <a class="gp-btn" href="https://play.google.com/store/apps/details?id=app.amatoria" target="_blank" rel="noopener">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#00d7fe" d="M7 4.5 26.6 24 7 43.5c-.6-.4-1-1.1-1-2V6.5c0-.9.4-1.6 1-2z"/><path fill="#00f076" d="M33.2 17.4 26.6 24 7 4.5c.3-.2.7-.3 1.1-.3.4 0 .8.1 1.2.3z"/><path fill="#ff3a44" d="M33.2 30.6 9.3 43.7c-.4.2-.8.3-1.2.3-.4 0-.8-.1-1.1-.3L26.6 24z"/><path fill="#ffd400" d="m41 24.4-7.8 6.2-6.6-6.6 6.6-6.6 7.6 5.6c.6.4.6 1.1.2 1.4z"/></svg>
-        <span class="gp-text"><span class="gp-small">Скачать в</span><span class="gp-big">Google Play</span></span>
+        <span class="gp-text"><span class="gp-small"><span data-l="ru">Скачать в</span><span data-l="en">Get it on</span></span><span class="gp-big">Google Play</span></span>
       </a>
     </div>
   </section>
@@ -143,8 +154,9 @@
   <div class="wrap">
     <div>© 2026 Amatoria · <a href="mailto:ilyshakyn@bk.ru">ilyshakyn@bk.ru</a></div>
     <div>
-      <a href="privacy.html">Политика конфиденциальности</a>
-      <a href="delete-account.html">Удаление аккаунта</a>
+      <a href="privacy.html"><span data-l="ru">Политика конфиденциальности</span><span data-l="en">Privacy Policy</span></a>
+      <a href="terms.html"><span data-l="ru">Соглашение</span><span data-l="en">Terms of Use</span></a>
+      <a href="delete-account.html"><span data-l="ru">Удаление аккаунта</span><span data-l="en">Delete account</span></a>
     </div>
   </div>
 </footer>
