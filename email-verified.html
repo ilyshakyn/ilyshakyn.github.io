@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Почта подтверждена — Amatoria</title>
+  <meta name="theme-color" content="#0d0d11">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css?v=2">
+  <style>
+    .verified { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 32px 20px; text-align: center; }
+    .verified .card { max-width: 420px; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 36px 26px; }
+    .verified .mark { width: 76px; height: 76px; margin: 0 auto 20px; border-radius: 50%; background: var(--grad); display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight: 900; }
+    .verified h1 { margin: 0 0 10px; font-size: 26px; }
+    .verified p { margin: 0 0 24px; color: var(--text-2); }
+    .verified .open { display: block; background: var(--grad); color: #fff; text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px; border-radius: 999px; }
+    .verified .hint { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main class="verified">
+  <div class="card">
+    <div class="mark">✓</div>
+    <h1 data-ru="Почта подтверждена" data-en="Email confirmed">Почта подтверждена</h1>
+    <p data-ru="Возвращайся в приложение Amatoria: регистрация продолжится автоматически."
+       data-en="Go back to the Amatoria app: sign-up will continue automatically.">Возвращайся в приложение Amatoria: регистрация продолжится автоматически.</p>
+    <a class="open" id="open" href="#" data-ru="Открыть приложение" data-en="Open the app">Открыть приложение</a>
+    <p class="hint" id="hint" data-ru="Если приложение не открылось, открой его сам: оно уже знает, что почта подтверждена."
+       data-en="If the app didn't open, open it yourself: it already knows your email is confirmed.">Если приложение не открылось, открой его сам: оно уже знает, что почта подтверждена.</p>
+  </div>
+</main>
+<script>
+  (function () {
+    var en = !/^ru\b/i.test(navigator.language || '');
+    if (en) {
+      document.documentElement.lang = 'en';
+      document.title = 'Email confirmed — Amatoria';
+      document.querySelectorAll('[data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-en'); });
+    }
+    var android = /Android/i.test(navigator.userAgent);
+    var btn = document.getElementById('open');
+    if (!android) {
+      // На компьютере или iPhone кнопка не поможет: приложение на телефоне
+      btn.style.display = 'none';
+      return;
+    }
+    var store = 'https://play.google.com/store/apps/details?id=app.amatoria';
+    btn.href = 'intent://open/#Intent;scheme=peakyou;package=app.amatoria;S.browser_fallback_url=' +
+      encodeURIComponent(store) + ';end';
+  })();
+</script>
+</body>
+</html>
