@@ -208,3 +208,5 @@ html[data-lang] hr.sep { display: none; }
 }
 .lang-toggle button:hover { color: var(--text); }
 .lang-toggle button.active { background: var(--pink); color: #fff; }
+nav.links { white-space: nowrap; }
+@media (max-width: 860px) { nav.links { display: none; } }
