@@ -1,0 +1,36 @@
+# Amatoria
+
+> Build dating confidence step by step: courses with daily real-life tasks, a 5-minute test and 86 short guides on talking to women, texting and first dates.
+
+Amatoria is a mobile app for men 18+. No pickup tricks or manipulation: practical tasks, prediction versus reality, respect for a no. The site is in English and in Russian (https://amatoria.me/ru/).
+
+## Download
+
+- [Google Play](https://play.google.com/store/apps/details?id=app.amatoria)
+
+## Pages
+
+- [Courses](https://amatoria.me/courses/): Amatoria courses for men: confidence, meeting women, conversation and dates. See the Core Course program step by step. Three difficulty levels, first 3 days free.
+- [Test](https://amatoria.me/test/): A 5-minute social and dating confidence test for men: 6 characteristics and 8 archetypes. Find out what holds you back with women and where to start.
+
+## Guides
+
+- [How to Start a Conversation With a Girl: 4 Ways and Examples](https://amatoria.me/guides/start-a-conversation/): How to approach a girl and start a conversation in person: four kinds of openers, real examples, what to say after she answers and how to end it well.
+- [Approach Anxiety: How to Get Over the Fear of Approaching Women](https://amatoria.me/guides/approach-anxiety/): What approach anxiety is, why it gets worse when you avoid it, and how to beat it: a long exhale, the 3-second rule and a ladder of small steps.
+- [How to Keep a Conversation Going With a Girl (With Examples)](https://amatoria.me/guides/keep-a-conversation-going/): How to keep a conversation going when you don't know what to say: follow-up questions, conversation anchors, short stories and what to do with silence.
+- [What to Text a Girl to Start a Conversation: Examples](https://amatoria.me/guides/what-to-text-a-girl/): What to text a girl you like instead of "hey": first messages based on her profile, how to keep texting, what to do if she doesn't reply and how to ask her out.
+- [What to Talk About on a First Date: Topics and Questions](https://amatoria.me/guides/first-date-conversation/): First date conversation topics and questions that work, what to avoid, how to handle silence, and how to end the date honestly.
+- [How to Stop Being Shy Around Girls and People: A 7-Day Plan](https://amatoria.me/guides/stop-being-shy/): How to stop being shy and awkward: short safe contacts every day, calmer body and voice, attention on other people, and a simple first-week plan.
+- [Fear of Rejection: How to Stop Being Afraid of a "No"](https://amatoria.me/guides/fear-of-rejection/): How to overcome the fear of rejection in dating: practice with small requests, what to say when she says no, and how to recover quickly.
+- [How to Be More Confident in Yourself: 7 Steps That Work](https://amatoria.me/guides/be-more-confident/): How to be more confident in yourself and around people without affirmations: small actions, calmer body and voice, testing your fears and daily practice.
+
+## Guides in Russian
+
+- [Как начать разговор с девушкой: способы и примеры фраз](https://amatoria.me/ru/guides/start-a-conversation/): Как познакомиться с девушкой на улице, в кафе или на учёбе: четыре способа начать разговор, примеры первых фраз и что говорить после её ответа.
+- [Страх подойти к девушке: как с ним справиться](https://amatoria.me/ru/guides/approach-anxiety/): Почему страшно подойти к девушке и познакомиться, и что делать: длинный выдох, правило 3 секунд, лестница из маленьких шагов и проверка прогноза.
+- [Как поддержать разговор с девушкой, если нечего сказать](https://amatoria.me/ru/guides/keep-a-conversation-going/): Как поддержать разговор и не молчать: уточняющие вопросы, разговорные якоря, истории о себе и возврат к теме. С примерами диалогов.
+- [Что написать девушке при знакомстве: примеры сообщений](https://amatoria.me/ru/guides/what-to-text-a-girl/): Что написать девушке первым вместо «привет, как дела»: примеры по профилю, как вести переписку, что делать, если она не отвечает, и как позвать на встречу.
+- [О чём говорить на первом свидании с девушкой: темы и вопросы](https://amatoria.me/ru/guides/first-date-conversation/): О чём говорить на первом свидании: темы, вопросы и примеры, чего лучше не спрашивать, что делать с паузами и как закончить встречу.
+- [Как перестать стесняться людей и девушек: план на каждый день](https://amatoria.me/ru/guides/stop-being-shy/): Как перестать стесняться общаться с людьми и девушками: короткие безопасные контакты, работа с телом и голосом, внимание наружу и понятный план.
+- [Страх отказа: как перестать бояться услышать «нет»](https://amatoria.me/ru/guides/fear-of-rejection/): Как побороть страх отказа при знакомстве: тренировка маленьких отказов, что говорить в ответ на «нет» и как быстро прийти в себя.
+- [Как стать увереннее в себе и в общении: 7 рабочих шагов](https://amatoria.me/ru/guides/be-more-confident/): Как стать увереннее в себе и поднять самооценку без аффирмаций: действия, тело и голос, прогноз против реальности, окружение и ежедневная практика.
